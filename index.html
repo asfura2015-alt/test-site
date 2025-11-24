@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>English with Pakhomova Irina — Репетитор английского</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg1: #ffecd2;
+      --bg2: #fcb69f;
+      --accent1: #ff5f6d;
+      --accent2: #ffc371;
+      --glass: rgba(255,255,255,0.6);
+      --text-dark: #16213e;
+      --card-shadow: 0 10px 30px rgba(22,33,62,0.12);
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Arial;background:linear-gradient(135deg,var(--bg1),var(--bg2));color:var(--text-dark);-webkit-font-smoothing:antialiased}
+
+    .wrap{max-width:1100px;margin:36px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .logo{display:flex;align-items:center;gap:12px}
+    .logo .mark{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;color:white;font-weight:800;font-size:20px;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    nav{display:flex;gap:18px;align-items:center}
+    nav a{color:var(--text-dark);text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:36px}
+    .hero-card{background:linear-gradient(180deg,rgba(255,255,255,0.85),rgba(255,255,255,0.75));padding:28px;border-radius:20px;box-shadow:var(--card-shadow)}
+    .kicker{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;padding:6px 12px;border-radius:999px;font-weight:700;font-size:13px}
+    h1{margin:12px 0 6px;font-size:38px;line-height:1.04;font-weight:800}
+    p.lead{margin:0 0 18px;color:#334155}
+    .cta-row{display:flex;gap:12px;align-items:center}
+    .btn{padding:12px 18px;border-radius:12px;border:none;font-weight:700;cursor:pointer}
+    .btn-primary{background:linear-gradient(90deg,var(--accent1),#ff8a65);color:white;box-shadow:0 8px 24px rgba(255,95,109,0.18)}
+    .btn-ghost{background:transparent;border:2px solid rgba(22,33,62,0.08)}
+
+    .features{display:flex;gap:12px;margin-top:18px}
+    .feature{flex:1;background:var(--glass);padding:12px;border-radius:12px;text-align:center;font-weight:600}
+
+    .teacher-card{background:linear-gradient(180deg,white,rgba(255,255,255,0.92));padding:18px;border-radius:18px;box-shadow:var(--card-shadow);text-align:center}
+    .photo{width:160px;height:160px;margin:0 auto;border-radius:16px;background:linear-gradient(135deg,#ffe7e1,#fff7e7);display:flex;align-items:center;justify-content:center;font-weight:700;color:#7b2d2d}
+    .tag{display:inline-block;margin-top:10px;padding:6px 10px;border-radius:999px;background:rgba(255,95,109,0.12);color:var(--accent1);font-weight:700}
+
+    section{margin-top:36px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+    .card{background:white;padding:18px;border-radius:14px;box-shadow:var(--card-shadow)}
+
+    footer{margin-top:36px;padding:20px;border-radius:12px;background:rgba(255,255,255,0.35);display:flex;justify-content:space-between;align-items:center}
+
+    @media (max-width:900px){.hero{grid-template-columns:1fr}.wrap{padding:18px}}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo">
+        <div class="mark">PI</div>
+        <div>
+          <div style="font-weight:800">English with Pakhomova Irina</div>
+          <div style="font-size:12px;color:rgba(22,33,62,0.6)">Репетитор английского — 25+ лет опыта</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#testimonials">Отзывы</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+    </header>
+
+    <div class="hero">
+      <div class="hero-card">
+        <span class="kicker">Пробный урок 30 мин — бесплатно</span>
+        <h1>Английский, который ваш ребёнок полюбит с первого урока</h1>
+        <p class="lead">Весёлые, наглядные занятия: чтение и правописание с нуля, говорение, аудирование. Индивидуально, в парах и мини-группах.</p>
+
+        <div class="cta-row">
+          <button class="btn btn-primary">Записаться</button>
+        </div>
+
+        <div class="features" aria-hidden="true">
+          <div class="feature">Игровой подход</div>
+          <div class="feature">Много практики</div>
+          <div class="feature">Быстрый результат</div>
+        </div>
+      </div>
+
+      <aside class="teacher-card">
+        <div class="photo">Фото</div>
+        <div style="margin-top:12px;font-weight:700;font-size:18px">Пахомова Ирина</div>
+        <div class="tag">25+ лет опыта • 7 лет онлайн</div>
+        <p style="margin-top:12px;color:rgba(22,33,62,0.7)">Сотни успешных учеников и довольных родителей</p>
+      </aside>
+    </div>
+
+    <section id="services">
+      <h2>Услуги</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card"><h3>Чтение и правописание с нуля</h3><p>Фонетика, буквы, первые слова, уверенное чтение.</p></div>
+        <div class="card"><h3>Говорение и аудирование</h3><p>Игровые диалоги, ситуации, активная речь.</p></div>
+        <div class="card"><h3>Индивидуальные занятия</h3><p>45 минут — полное погружение и персональный прогресс.</p></div>
+        <div class="card"><h3>Пары и мини-группы</h3><p>Обучение в комфортной атмосфере 2–4 человека.</p></div>
+      </div>
+    </section>
+
+    <section id="prices">
+      <h2>Стоимость занятий</h2>
+      <div class="grid" style="margin-top:12px">
+        <div class="card"><h3>Пробный урок — 30 мин</h3><p><strong>Бесплатно</strong></p></div>
+        <div class="card"><h3>Индивидуально — 45 мин</h3><p><strong>1650 ₽</strong></p></div>
+        <div class="card"><h3>Пара — 50 мин</h3><p><strong>950 ₽</strong> с человека</p></div>
+        <div class="card"><h3>Мини-группа 3–4 чел — 50 мин</h3><p><strong>825 ₽</strong> с человека</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© Пахомова Ирина — Репетитор английского</div>
+      <div style="font-size:13px;color:rgba(22,33,62,0.65)">25 лет опыта</div>
+    </footer>
+  </div>
+</body>
+</html>
